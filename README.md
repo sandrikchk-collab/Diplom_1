@@ -1,24 +1,18 @@
-## Задание 1: Юнит-тесты
+# Diplom_1 — юнит-тесты Stellar Burgers
 
-### Автотесты для проверки программы, которая помогает заказать бургер в Stellar Burgers
+Юнит-тесты программы, которая помогает собрать бургер. Основной класс — `Burger`: булочка и ингредиенты в его тестах заменены моками.
 
-### Реализованные сценарии
+## Структура
+- `praktikum/` — код программы
+- `tests/` — тесты, по файлу на каждый модуль
+  - `test_burger.py` — класс `Burger` (моки и параметризация)
+  - `test_bun.py`, `test_ingredient.py`, `test_database.py`, `test_praktikum.py` — остальные модули
+  - `conftest.py` — фикстуры с моками
+- `data.py` — тестовые данные
+- `htmlcov/` — отчёт о покрытии (100%), открыть `htmlcov/index.html`
 
-Созданы юнит-тесты, покрывающие классы `Bun`, `Burger`, `Ingredient`, `Database`
-
-Процент покрытия 100% (отчет: `htmlcov/index.html`)
-
-### Структура проекта
-
-- `praktikum` - пакет, содержащий код программы
-- `tests` - пакет, содержащий тесты, разделенные по классам. Например, `bun_test.py`, `burger_test.py` и т.д.
-
-### Запуск автотестов
-
-**Установка зависимостей**
-
-> `$ pip install -r requirements.txt`
-
-**Запуск автотестов и создание HTML-отчета о покрытии**
-
->  `$ pytest --cov=praktikum --cov-report=html`
+## Запуск
+```bash
+pip install -r requirements.txt
+pytest --cov=praktikum --cov-report=term-missing --cov-report=html
+```
